@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="Auralis — your Discord music companion. Bring music and good vibes to your server.">
+  <title>Auralis — Feel Every Beat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Auralis home">
+      <span class="brand-mark"><span></span><span></span><span></span><span></span></span>
+      <span>AURALIS</span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#features">Features</a><a href="#premium">Premium</a><a href="#nop">NOP</a><a href="#commands">Commands</a>
+      <a class="nav-support" href="https://discord.gg/Mnze8n4AK" target="_blank" rel="noopener">Support server ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR DISCORD MUSIC COMPANION</div>
+        <h1>Feel every beat.<br><span>Experience Auralis.</span></h1>
+        <p class="hero-text">Bring music, rhythm and good vibes to your Discord server with a smooth, easy-to-use experience.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://discord.com/oauth2/authorize?client_id=1553885457006465025&permissions=8&integration_type=0&scope=applications.commands+bot" target="_blank" rel="noopener">Add to Discord <span>↗</span></a>
+          <a class="button button-ghost" href="#features">Explore features <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-dot"></span> Made for your server. Built around your vibe.</div>
+      </div>
+      <div class="visual-wrap" aria-label="Abstract purple audio visualizer">
+        <div class="visual-glow"></div>
+        <div class="visual-card">
+          <div class="visual-top"><span class="tiny-label">NOW PLAYING</span><span class="equalizer"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="disc"><div class="disc-core"><span class="brand-mark"><span></span><span></span><span></span><span></span></span></div></div>
+          <div class="visual-title">Your server. Your soundtrack.</div>
+          <div class="visual-subtitle">Auralis brings the atmosphere.</div>
+          <div class="waveform" aria-hidden="true"></div>
+          <div class="visual-bottom"><span> A U R A L I S </span><span>♪</span></div>
+        </div>
+        <div class="float-chip chip-one">♫ <span>Music vibes</span></div>
+        <div class="float-chip chip-two">✦ <span>Premium feel</span></div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap">
+      <div><strong>Music</strong><span>Playback experience</span></div>
+      <div><strong>Simple</strong><span>Easy-to-use commands</span></div>
+      <div><strong>Premium</strong><span>Extra customization</span></div>
+    </section>
+
+    <section class="content-section section-wrap" id="features">
+      <div class="section-heading"><div class="eyebrow">WHAT MAKES IT DIFFERENT</div><h2>Everything for the <span>vibe.</span></h2><p>A focused set of features to make your Discord experience feel better.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">♫</div><h3>Music playback</h3><p>Enjoy music in your voice channels and keep the atmosphere going.</p></article>
+        <article class="feature-card"><div class="feature-icon">◈</div><h3>Music sources</h3><p>Designed around popular music sources, including YouTube and Spotify support.</p></article>
+        <article class="feature-card"><div class="feature-icon">⌘</div><h3>Simple commands</h3><p>Quick, approachable controls that make listening with your community easy.</p></article>
+        <article class="feature-card"><div class="feature-icon">✧</div><h3>AFK utilities</h3><p>Useful server-side presence features alongside the music experience.</p></article>
+      </div>
+    </section>
+
+    <section class="plans-section" id="premium">
+      <div class="section-wrap plan-layout">
+        <div class="section-heading align-left"><div class="eyebrow">UNLOCK MORE</div><h2>Make it <span>personal.</span></h2><p>Give your Auralis experience a more customized identity.</p></div>
+        <article class="plan-card premium-card">
+          <div class="plan-top"><span class="plan-icon">✦</span><span class="plan-label">PREMIUM</span></div>
+          <h3>Auralis Premium</h3><p class="plan-description">A little more personality for your bot experience.</p>
+          <div class="plan-feature"><span>✓</span> Custom bot branding with <b>.branding</b></div>
+          <div class="plan-feature muted"><span>＋</span> More premium features may arrive later</div>
+          <a class="text-link" href="https://discord.gg/Mnze8n4AK" target="_blank" rel="noopener">Ask about Premium <span>↗</span></a>
+        </article>
+        <article class="plan-card nop-card" id="nop">
+          <div class="plan-top"><span class="plan-icon">⌘</span><span class="plan-label">SEPARATE ACCESS</span></div>
+          <h3>NOP Plans</h3><p class="plan-description">A separate access option, independent from Premium.</p>
+          <div class="plan-feature"><span>✓</span> Separate from Premium</div>
+          <div class="plan-feature"><span>✓</span> Details shared through the support server</div>
+          <a class="text-link" href="https://discord.gg/Mnze8n4AK" target="_blank" rel="noopener">Ask about NOP <span>↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap commands-section" id="commands">
+      <div class="section-heading"><div class="eyebrow">GETTING STARTED</div><h2>Ready when <span>you are.</span></h2><p>Invite Auralis and check the latest command list in the support community.</p></div>
+      <div class="command-panel">
+        <div class="command-symbol">/</div><div><h3>Find your commands</h3><p>Command availability can change with bot updates. Visit the support server for the current list and help.</p></div>
+        <a class="button button-secondary" href="https://discord.gg/Mnze8n4AK" target="_blank" rel="noopener">View support server ↗</a>
+      </div>
+    </section>
+
+    <section class="cta-section section-wrap">
+      <div class="cta-box"><div class="eyebrow">LET THE MUSIC PLAY</div><h2>Your server deserves <span>Auralis.</span></h2><p>Bring your community together, one track at a time.</p><a class="button button-primary" href="https://discord.com/oauth2/authorize?client_id=1553885457006465025&permissions=8&integration_type=0&scope=applications.commands+bot" target="_blank" rel="noopener">Add Auralis to Discord ↗</a></div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark"><span></span><span></span><span></span><span></span></span><span>AURALIS</span></a><span>© <span id="year"></span> Auralis. All rights reserved.</span><a href="https://discord.gg/Mnze8n4AK" target="_blank" rel="noopener">Support community ↗</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
