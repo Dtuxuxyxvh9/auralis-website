@@ -35,7 +35,11 @@ function setOffline(message = "Unavailable") {
 
 async function loadLiveStats() {
   try {
-    const response = await fetch(STATS_API_URL, { cache: "no-store" });
+    const response = await fetch(STATS_API_URL + "?t=" + Date.now(), {
+  method: "GET",
+  mode: "cors",
+  cache: "no-store"
+});
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
 
     const data = await response.json();
