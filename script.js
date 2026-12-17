@@ -17,7 +17,7 @@ const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
 
 // Configure this to the HTTPS URL that proxies to the bot's Stats API port.
-const STATS_API_URL = "https://api.auralis.pntr.dev/api/stats";
+const STATS_API_URL = "https://auralis-api.sheru.cloud/api/stats";
 
 const serverEl = document.getElementById("stat-servers");
 const usersEl = document.getElementById("stat-users");
