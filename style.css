@@ -20,3 +20,49 @@
 .button-primary:hover{box-shadow:0 13px 38px #9993b844}
 .premium-card{background:linear-gradient(145deg,#22212c,#14151c);border-color:#a995d644}
 .cta-box{background:radial-gradient(ellipse at 50% 0%,#74658c33,transparent 65%),#14151c;border-color:#a995d633}
+
+
+/* Auralis live statistics */
+.stats {
+  position: relative;
+  gap: 0;
+}
+.stats .stat-card {
+  min-width: 0;
+  padding: 4px 12px;
+}
+.stats .stat-card strong {
+  font: 700 clamp(20px, 3vw, 27px) Outfit, sans-serif;
+  color: #e8e7ef;
+}
+.stats .stat-card span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+.stats .status-value {
+  color: #d7d3e2;
+}
+.stats .status-dot {
+  width: 7px;
+  height: 7px;
+  display: inline-block;
+  border-radius: 50%;
+  background: #8d8799;
+}
+.stats .status-dot.is-online {
+  background: #72d6a0;
+  box-shadow: 0 0 12px #72d6a088;
+}
+.stats .stats-updated {
+  grid-column: 1 / -1;
+  margin: 16px 0 0;
+  text-align: center;
+  color: #777184;
+  font-size: 10px;
+}
+@media(max-width:600px) {
+  .stats .stat-card { padding: 4px 5px; }
+  .stats .stat-card strong { font-size: 16px; }
+}

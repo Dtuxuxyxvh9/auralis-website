@@ -54,10 +54,20 @@
       </div>
     </section>
 
-    <section class="stats section-wrap">
-      <div><strong>Music</strong><span>Playback experience</span></div>
-      <div><strong>Simple</strong><span>Easy-to-use commands</span></div>
-      <div><strong>Premium</strong><span>Extra customization</span></div>
+    <section class="stats section-wrap" aria-label="Auralis live statistics">
+      <div class="stat-card">
+        <strong id="stat-servers">—</strong>
+        <span>Total Servers</span>
+      </div>
+      <div class="stat-card">
+        <strong id="stat-users">—</strong>
+        <span>Users Across Servers</span>
+      </div>
+      <div class="stat-card">
+        <strong class="status-value" id="stat-status">Checking…</strong>
+        <span><i class="status-dot" id="stat-status-dot"></i> Bot Status</span>
+      </div>
+      <p class="stats-updated" id="stats-updated">Connecting to live statistics…</p>
     </section>
 
     <section class="content-section section-wrap" id="features">
