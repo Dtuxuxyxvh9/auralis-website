@@ -58,5 +58,6 @@ async function loadLiveStats() {
   }
 }
 
+console.log("AURALIS STATS SCRIPT LOADED");
 loadLiveStats();
 setInterval(loadLiveStats, 15000);
