@@ -66,3 +66,6 @@
   .stats .stat-card { padding: 4px 5px; }
   .stats .stat-card strong { font-size: 16px; }
 }
+.footer-links{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:11px;color:#a2a6b2}
+.footer-links a{white-space:nowrap}
+@media(max-width:700px){.footer-links{width:100%;gap:12px}.footer>span{order:3;width:100%}}
