@@ -1,0 +1,11 @@
+.orb{position:relative;width:250px;height:250px;margin:28px auto;border-radius:50%}
+.orb::before{content:"";position:absolute;inset:35px;border-radius:50%;background:#a995d6;filter:blur(38px);opacity:.35;animation:orb-glow 2.4s ease-in-out infinite alternate}
+.orb img{position:absolute;inset:0;margin:auto;width:132px;height:132px;border-radius:50%;object-fit:cover;border:3px solid #ffffffcc}
+.orb-ring{position:absolute;inset:48px;border-radius:50%;background:conic-gradient(transparent,#c9b6ff,transparent 35%,transparent 50%,#fff,transparent 85%);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));animation:orb-spin 5s linear infinite}
+.orb-bars{position:absolute;inset:0}
+.orb-bars i{position:absolute;left:calc(50% - 2px);top:calc(50% - 88px);width:4px;height:var(--h);transform-origin:2px 88px;transform:rotate(var(--a)) translateY(calc(var(--h) * -1))}
+.orb-bars i::after{content:"";position:absolute;inset:0;border-radius:4px;background:linear-gradient(#fff,#8d74cc);transform-origin:bottom;animation:orb-bar .7s var(--d) ease-in-out infinite alternate}
+@keyframes orb-bar{from{transform:scaleY(.25)}to{transform:scaleY(1.15)}}
+@keyframes orb-spin{to{transform:rotate(360deg)}}
+@keyframes orb-glow{to{opacity:.6;transform:scale(1.12)}}
+@media(prefers-reduced-motion:reduce){.orb *,.orb *::after,.orb::before{animation:none!important}}
