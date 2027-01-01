@@ -65,3 +65,19 @@ async function loadLiveStats() {
 console.log("AURALIS STATS SCRIPT LOADED");
 loadLiveStats();
 setInterval(loadLiveStats, 15000);
+
+
+// Owner profile: copy Discord user ID
+const copyOwnerId = document.getElementById('copy-owner-id');
+if (copyOwnerId) {
+  copyOwnerId.addEventListener('click', async () => {
+    const value = copyOwnerId.dataset.copy;
+    try {
+      await navigator.clipboard.writeText(value);
+      copyOwnerId.innerHTML = '<span>✓</span> Copied';
+      setTimeout(() => { copyOwnerId.innerHTML = '<span>▢</span> Copy ID'; }, 1800);
+    } catch (error) {
+      copyOwnerId.textContent = value;
+    }
+  });
+}

@@ -71,30 +71,52 @@
 @media(max-width:700px){.footer-links{width:100%;gap:12px}.footer>span{order:3;width:100%}}
 
 
-/* Meet the creator */
-.creator-section{padding:20px 0 110px}
-.creator-card{position:relative;isolation:isolate;display:grid;grid-template-columns:190px 1fr;align-items:center;gap:34px;min-height:340px;padding:42px 48px;border:1px solid #a995d655;border-radius:25px;overflow:hidden;background:linear-gradient(125deg,#171820f5,#101117f7 58%,#191522f5);box-shadow:0 24px 85px #0006,inset 0 1px #ffffff0c}
-.creator-card:before{content:"";position:absolute;z-index:-1;width:330px;height:330px;left:-90px;top:-120px;border-radius:50%;background:#8c6bd2;filter:blur(110px);opacity:.2}
-.creator-card:after{content:"";position:absolute;z-index:-1;width:340px;height:340px;right:-120px;bottom:-190px;border-radius:50%;background:#8d68cf;filter:blur(95px);opacity:.2}
-.creator-avatar{position:relative;width:172px;height:172px;border-radius:50%;display:grid;place-items:center;border:2px solid #b9a0f1;background:radial-gradient(circle at 35% 25%,#57417c,#1b1a27 65%);box-shadow:0 0 0 9px #a995d611,0 0 55px #9470d044}
-.creator-avatar span{font:800 78px Outfit,sans-serif;color:#e7e1f4;text-shadow:0 0 30px #b99cff66}
-.creator-avatar i{position:absolute;right:-7px;bottom:15px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#171522;border:1px solid #b99cff;color:#c6adff;font-style:normal;font-size:20px}
-.creator-info{position:relative;z-index:1;max-width:620px}
-.creator-kicker{font-size:9px;letter-spacing:2.4px;color:#bba3ff;font-weight:700}
-.creator-info h3{font:800 clamp(34px,5vw,48px)/1.1 Outfit,sans-serif;margin:12px 0 4px;letter-spacing:-1.5px}
-.creator-handle{color:#bcb5cb;font-size:16px;font-weight:600}
-.discord-mark{color:#b99cff;margin-left:7px}
-.creator-role{display:inline-flex;align-items:center;gap:9px;margin-top:20px;padding:10px 15px;border:1px solid #a995d677;border-radius:30px;background:#a995d61a;color:#e7ddff;font-size:12px;font-weight:700}
-.creator-role span{color:#c8afff}
-.creator-bio{max-width:430px;color:#c0bacb;font-size:14px;line-height:1.7;margin:22px 0}
-.creator-meta{display:flex;flex-wrap:wrap;gap:10px}
-.creator-meta>div{display:flex;align-items:center;gap:10px;min-width:145px;padding:12px 14px;border:1px solid #ffffff12;border-radius:13px;background:#ffffff05}
-.meta-icon{font-size:19px;color:#bda5f5}
-.creator-meta b,.creator-meta small{display:block}
-.creator-meta b{font-size:10px;color:#e6e1ed}
-.creator-meta small{font-size:9px;color:#938ba0;margin-top:3px}
-.creator-watermark{position:absolute;z-index:-1;right:8%;top:50%;transform:translateY(-58%);font:800 210px/.9 Outfit,sans-serif;color:#b9a7e8;opacity:.07;pointer-events:none}
-.creator-quote{grid-column:1/-1;border-top:1px solid #ffffff12;padding-top:20px;color:#bdb5ca;font:italic 14px Georgia,serif}
-.creator-quote span{font:700 34px Georgia,serif;color:#b99cff;vertical-align:-10px;margin-right:10px}
-.creator-cta{display:flex;justify-content:center;margin-top:28px}
-@media(max-width:700px){.creator-section{padding-bottom:80px}.creator-card{grid-template-columns:1fr;justify-items:center;text-align:center;padding:32px 20px;gap:22px}.creator-avatar{width:140px;height:140px}.creator-avatar span{font-size:64px}.creator-info{width:100%}.creator-bio{margin-left:auto;margin-right:auto}.creator-meta{justify-content:center}.creator-meta>div{flex:1;min-width:125px;text-align:left}.creator-quote{text-align:left}.creator-watermark{right:0;font-size:160px}}
+/* Auralis monochrome identity — black, silver and white */
+:root{--bg:#050505;--panel:#101010;--panel2:#171717;--text:#f5f5f5;--muted:#a4a4a4;--purple:#d8d8d8;--purple2:#8d8d8d;--line:rgba(220,220,220,.16)}
+body{background:#050505}
+.ambient-one,.ambient-two{background:#aeb2ba;opacity:.09}
+.eyebrow{color:#bcbcbc}.pulse,.note-dot{background:#d7d7d7;box-shadow:0 0 12px #d7d7d766}
+.hero h1 span,.section-heading h2 span,.cta-box h2 span{background:linear-gradient(90deg,#fff,#8c8c8c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-links{color:#c7c7c7}.nav-links a:hover,.footer a:hover{color:#fff}
+.button-primary{background:linear-gradient(115deg,#f0f0f0,#888);color:#080808;box-shadow:0 10px 35px #fff2}
+.button-ghost,.button-secondary{color:#eee;border-color:#ffffff25;background:#ffffff08}
+.visual-glow{background:#bfc3cb;opacity:.13}.visual-card{background:linear-gradient(145deg,#1b1b1bed,#0b0b0bf5);border-color:#ffffff25}
+.visual-card:before{background:#bfc3cb;opacity:.08}.tiny-label,.visual-bottom{color:#aaa}
+.equalizer i{background:#dedede}.disc{background:repeating-radial-gradient(circle at center,#151515 0 3px,#292929 4px 5px,#111 6px 9px);box-shadow:0 0 55px #fff2,0 15px 40px #0008}
+.disc-core{background:linear-gradient(145deg,#eee,#666);box-shadow:0 0 25px #fff4}
+.float-chip{background:#171717;color:#eee;border-color:#ffffff24}.float-chip span{color:#aaa}
+.feature-card,.plan-card{background:linear-gradient(145deg,#191919,#101010)}
+.feature-card:hover,.plan-card:hover{border-color:#ffffff55}.feature-icon,.plan-icon,.command-symbol{color:#eee;background:#ffffff12}
+.plans-section{background:linear-gradient(180deg,#101010,#080808)}.premium-card{background:linear-gradient(145deg,#222,#121212);border-color:#ffffff35}
+.plan-feature,.text-link{color:#ddd}.plan-feature span{color:#fff}.command-panel{background:#121212}.cta-box{background:radial-gradient(ellipse at 50% 0%,#ffffff12,transparent 65%),#111;border-color:#ffffff2b}
+
+/* Owner profile */
+.owner-section{padding:95px 0 105px;scroll-margin-top:85px}
+.owner-kicker{display:flex;align-items:center;gap:17px;margin:0 0 25px;color:#c9c9c9;font:500 12px/1.4 "DM Sans",sans-serif;letter-spacing:3px}
+.owner-kicker i{height:1px;flex:1;background:linear-gradient(90deg,#aaa9,transparent)}
+.owner-star{font-size:23px;color:#eee}
+.owner-card{position:relative;display:grid;grid-template-columns:250px 1fr;gap:35px;align-items:center;padding:42px;border:1px solid #bdbdbd55;border-radius:27px;overflow:hidden;background:linear-gradient(135deg,#161616,#080808 55%,#171717);box-shadow:0 28px 90px #0009,inset 0 1px #ffffff18}
+.owner-card:before,.owner-card:after{content:"";position:absolute;pointer-events:none;border:1px solid #ffffff12;border-radius:50%;width:430px;height:430px;right:-220px;top:-250px;transform:rotate(-25deg)}
+.owner-card:after{width:330px;height:330px;right:-165px;top:auto;bottom:-240px}
+.owner-orbit{height:220px;width:220px;border-radius:50%;position:relative;display:grid;place-items:center;margin:auto;background:radial-gradient(circle,#292929 0,#111 58%,#080808 70%);border:1px solid #eee8;box-shadow:0 0 45px #fff1,inset 0 0 35px #fff1}
+.owner-orbit-ring{position:absolute;width:250px;height:90px;border:1px solid #ddd;border-radius:50%;transform:rotate(-28deg);box-shadow:0 0 15px #fff4}
+.owner-monogram{font:800 100px Outfit,sans-serif;color:#e8e8e8;text-shadow:0 0 35px #fff4}
+.owner-orbit-star{position:absolute;right:6px;top:15px;color:#fff;font-size:22px}
+.owner-main,.owner-actions{position:relative;z-index:1}.owner-overline{font-size:10px;letter-spacing:2.5px;color:#aaa}.owner-main h2{font:800 48px/1.05 Outfit,sans-serif;margin:12px 0 4px;letter-spacing:-1.5px}.owner-handle{font-size:18px;color:#aaa}.owner-role{display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding:11px 16px;border:1px solid #aaa8;border-radius:30px;color:#eee;font-size:13px}.owner-role span{font-size:18px}.owner-bio{font-size:15px;line-height:1.7;color:#aaa;max-width:520px;margin:24px 0}
+.owner-presence{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid #ffffff18;border-radius:15px;background:#ffffff05;max-width:520px}.presence-symbol{font-size:22px;color:#ddd}.owner-presence small,.owner-id small{display:block;color:#999;font-size:9px;letter-spacing:2px;margin-bottom:5px}.owner-presence strong{font-size:13px;font-weight:600;color:#eee}.owner-actions{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:17px;border:1px solid #ffffff20;border-radius:17px;background:#050505a8;flex-wrap:wrap}.owner-id{display:flex;align-items:center;gap:13px;margin-right:auto;min-width:245px}.discord-mark{font-size:28px;color:#eee}.owner-id strong{font:500 14px Outfit,sans-serif;color:#eee;letter-spacing:.3px}.owner-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 19px;border-radius:30px;border:1px solid #ffffff30;background:#ffffff06;color:#eee;font:600 12px "DM Sans",sans-serif;cursor:pointer;min-height:46px}.owner-button:hover{background:#ffffff13;border-color:#ddd}.owner-button span{font-size:18px}.owner-discord{background:#e5e5e5;color:#080808;border-color:#e5e5e5}.owner-discord:hover{background:#fff}.owner-quote{text-align:center;color:#aaa;font:italic 17px/1.7 Georgia,serif;margin:32px 0 0}
+@media(max-width:700px){.owner-section{padding:70px 0 80px}.owner-card{grid-template-columns:1fr;gap:22px;padding:27px 20px}.owner-orbit{width:155px;height:155px}.owner-orbit-ring{width:180px;height:65px}.owner-monogram{font-size:72px}.owner-main h2{font-size:39px}.owner-actions{grid-column:auto;align-items:stretch;flex-direction:column;padding:14px}.owner-id{min-width:0;margin:0 0 5px}.owner-button{width:100%}.owner-quote{font-size:15px}.owner-kicker{font-size:10px;letter-spacing:2px}}
+
+/* NovaR owner profile card */
+.owner-card{display:block;position:relative;padding:0;overflow:hidden;border:1px solid #bdbdbd66;border-radius:26px;background:#080808;box-shadow:0 25px 80px #000b}
+.owner-profile-banner{height:190px;background:linear-gradient(180deg,#0002,#0009),url("assets/novar-banner.gif") center 48%/cover no-repeat;border-bottom:1px solid #ffffff20}
+.owner-profile-content{position:relative;padding:0 34px 30px}
+.owner-avatar{width:142px;height:142px;object-fit:cover;border-radius:50%;border:5px solid #090909;outline:1px solid #d8d8d8aa;margin-top:-73px;position:relative;z-index:2;box-shadow:0 8px 35px #000b}
+.owner-profile-heading{margin-top:12px}
+.owner-profile-heading .owner-overline{font-size:10px;letter-spacing:2.5px;color:#aaa}
+.owner-profile-heading h2{font:800 46px/1.05 Outfit,sans-serif;margin:9px 0 3px;letter-spacing:-1.5px;color:#f5f5f5}
+.owner-profile-heading .owner-handle{font-size:17px;color:#aaa}
+.owner-profile-heading .owner-role{margin-top:15px}
+.owner-profile-content .owner-bio{font-size:15px;line-height:1.7;color:#aaa;margin:20px 0 24px}
+.owner-profile-content .owner-actions{display:flex;align-items:center;gap:12px;padding:16px;border:1px solid #ffffff20;border-radius:17px;background:#ffffff05;flex-wrap:wrap}
+.owner-profile-content .owner-id{margin-right:auto}
+@media(max-width:700px){.owner-profile-banner{height:145px}.owner-profile-content{padding:0 19px 20px}.owner-avatar{width:112px;height:112px;margin-top:-57px}.owner-profile-heading h2{font-size:38px}.owner-profile-content .owner-actions{align-items:stretch;flex-direction:column;padding:13px}.owner-profile-content .owner-id{min-width:0;margin:0 0 5px}.owner-profile-content .owner-button{width:100%}}
