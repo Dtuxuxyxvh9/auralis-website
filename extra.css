@@ -1,0 +1,20 @@
+#progress{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#8d74cc,#fff);z-index:99}
+.demo{max-width:620px;margin:24px auto 0;padding:18px;border:1px solid #ffffff1f;border-radius:20px;background:#0b0b10;text-align:left}
+.demo-log{height:190px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;overflow:hidden}
+.demo-log p{margin:0;padding:10px 14px;border-radius:14px;font-size:14px;max-width:85%}
+.demo-log .me{align-self:flex-end;background:#3b3157;font-family:monospace}
+.demo-log .bot{align-self:flex-start;background:#1a1a21;border-left:3px solid #a995d6}
+.demo-keys{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+.demo-keys button{padding:10px 16px;border-radius:20px;border:1px solid #ffffff26;background:#15151c;color:#eee;font:13px monospace;cursor:pointer}
+.demo-keys button:active{transform:scale(.95)}
+.demo small{color:#777}
+.chip-one{transform:translateY(-36px)}
+.cats{max-width:620px;margin:24px auto 0;display:grid;gap:10px;text-align:left}
+.cat{border:1px solid #ffffff1c;border-radius:16px;background:#0b0b10}
+.cat summary{display:flex;justify-content:space-between;padding:15px 18px;cursor:pointer;font-weight:600;list-style:none}
+.cat summary b{color:#a995d6}
+.cat[open]{border-color:#a995d699}
+.cat div{display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 16px}
+.cats code{padding:6px 10px;border-radius:8px;background:#1a1a23;font-size:13px}
+.cat span{align-self:center;color:#888;font-size:12px}
+.cats p{color:#888;font-size:13px;text-align:center}
