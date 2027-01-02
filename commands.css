@@ -1,0 +1,19 @@
+.cmd-page{width:min(960px,calc(100% - 32px));margin:0 auto;padding:40px 0 80px}
+.cmd-page h1{font:800 clamp(34px,8vw,52px)/1.1 Outfit,sans-serif;margin:0 0 8px}
+.lead{color:#999;margin:0 0 24px}
+.back{color:#ccc;font-size:14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{padding:10px 16px;border:1px solid #ffffff20;border-radius:30px;background:#121218;color:#ccc;cursor:pointer}
+.tabs button.on{background:#eee;color:#08080a}
+#search{width:100%;margin:16px 0 22px;padding:14px 20px;border:1px solid #ffffff20;border-radius:30px;background:#0b0b10;color:#eee;font:14px "DM Sans",sans-serif}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;align-items:start}
+.mod{border:1px solid #ffffff1a;border-radius:22px;background:linear-gradient(160deg,#15151d,#08080c)}
+.mod[hidden]{display:none}
+.mod[open]{border-color:#a995d6aa}
+.mod summary{list-style:none;cursor:pointer;padding:22px}
+.mod small{color:#a995d6;font:12px monospace;letter-spacing:1px}
+.mod h2{font:700 24px Outfit,sans-serif;margin:34px 0 6px}
+.mod summary p{margin:0;color:#888;font-size:13px}
+.mod div{display:flex;flex-wrap:wrap;gap:8px;padding:0 22px 22px}
+.chip{padding:8px 12px;border:1px solid #ffffff18;border-radius:20px;background:#08080c;color:#eee;font:12px monospace;cursor:pointer}
+.all-link{text-align:center;margin:24px 0 0}

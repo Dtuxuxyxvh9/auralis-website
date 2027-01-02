@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Auralis — your Discord music companion. Bring music and good vibes to your server.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Auralis — Feel Every Beat">
+<meta property="og:description" content="Your Discord music companion. Bring music and good vibes to your server.">
+<meta property="og:image" content="https://auralis.pntr.dev/assets/auralis_pfp.gif?v=20261231">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://auralis.pntr.dev/assets/auralis_pfp.gif?v=20261231">
+  <title>Auralis Commands</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/gif" href="assets/auralis_pfp.gif?v=20261231">
+  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="owner.css?v=5">
+  <link rel="stylesheet" href="orb.css?v=7">
+  <link rel="stylesheet" href="extra.css?v=9">
+  <link rel="stylesheet" href="commands.css?v=11">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-avatar"><img src="assets/auralis_pfp.gif" alt=""></span><span>AURALIS</span></a>
+    <a class="back" href="index.html">← Home</a>
+  </header>
+  <main class="cmd-page">
+    <h1>Browse commands</h1>
+    <p class="lead">Open a module and tap a command to copy it.</p>
+    <div class="tabs"><button type="button" data-filter="all" class=on>All</button><button type="button" data-filter="music">Music</button><button type="button" data-filter="fun">Community &amp; Fun</button><button type="button" data-filter="utility">Utility</button><button type="button" data-filter="config">Config</button></div>
+    <input id="search" type="search" placeholder="Search commands…" aria-label="Search commands">
+    <div class="mods"><details class="mod" data-group="music"><summary><small>01 · 14 cmds</small><h2>🎵 Music Playback</h2><p>Play, filters, volume and lyrics.</p></summary><div><button class="chip" type="button">.autoplay</button><button class="chip" type="button">.filter</button><button class="chip" type="button">.loop</button><button class="chip" type="button">.lyrics</button><button class="chip" type="button">.nowplaying</button><button class="chip" type="button">.pause</button><button class="chip" type="button">.play</button><button class="chip" type="button">.previous</button><button class="chip" type="button">.resume</button><button class="chip" type="button">.search</button><button class="chip" type="button">.seek</button><button class="chip" type="button">.skip</button><button class="chip" type="button">.stop</button><button class="chip" type="button">.volume</button></div></details><details class="mod" data-group="music"><summary><small>02 · 6 cmds</small><h2>🔀 Queue Controls</h2><p>Manage what plays next.</p></summary><div><button class="chip" type="button">.clear</button><button class="chip" type="button">.jump</button><button class="chip" type="button">.move</button><button class="chip" type="button">.queue</button><button class="chip" type="button">.remove</button><button class="chip" type="button">.shuffle</button></div></details><details class="mod" data-group="music"><summary><small>03 · 4 cmds</small><h2>💚 Liked Songs</h2><p>Save and replay your favourites.</p></summary><div><button class="chip" type="button">.like</button><button class="chip" type="button">.playliked</button><button class="chip" type="button">.showliked</button><button class="chip" type="button">.unlike</button></div></details><details class="mod" data-group="utility"><summary><small>04 · 14 cmds</small><h2>🛠️ Utility &amp; Info</h2><p>Server, user and bot information.</p></summary><div><button class="chip" type="button">.banner</button><button class="chip" type="button">.boostcount</button><button class="chip" type="button">.botinfo</button><button class="chip" type="button">.broadcast</button><button class="chip" type="button">.channelinfo</button><button class="chip" type="button">.invite</button><button class="chip" type="button">.joined-at</button><button class="chip" type="button">.ping</button><button class="chip" type="button">.roleinfo</button><button class="chip" type="button">.serverinfo</button><button class="chip" type="button">.snipe</button><button class="chip" type="button">.stats</button><button class="chip" type="button">.userinfo</button><button class="chip" type="button">.vcinfo</button></div></details><details class="mod" data-group="fun"><summary><small>05 · 15 cmds</small><h2>🎮 Fun &amp; Social</h2><p>Reactions, family and games.</p></summary><div><button class="chip" type="button">.adopt</button><button class="chip" type="button">.bleh</button><button class="chip" type="button">.divorce</button><button class="chip" type="button">.family</button><button class="chip" type="button">.hack</button><button class="chip" type="button">.hug</button><button class="chip" type="button">.jailed</button><button class="chip" type="button">.kiss</button><button class="chip" type="button">.marry</button><button class="chip" type="button">.pat</button><button class="chip" type="button">.punch</button><button class="chip" type="button">.ship</button><button class="chip" type="button">.slap</button><button class="chip" type="button">.wanted</button><button class="chip" type="button">.wave</button></div></details><details class="mod" data-group="fun"><summary><small>06 · 3 cmds</small><h2>👻 AFK System</h2><p>Set your away status.</p></summary><div><button class="chip" type="button">.afk</button><button class="chip" type="button">.afklist</button><button class="chip" type="button">.unafk</button></div></details><details class="mod" data-group="utility"><summary><small>07 · 3 cmds</small><h2>🖼️ Image Studio</h2><p>Avatars, images and memes.</p></summary><div><button class="chip" type="button">.avatar</button><button class="chip" type="button">.image</button><button class="chip" type="button">.meme</button></div></details><details class="mod" data-group="fun"><summary><small>08 · 7 cmds</small><h2>🎉 Giveaways</h2><p>Start and manage giveaways.</p></summary><div><button class="chip" type="button">.gdelete</button><button class="chip" type="button">.gend</button><button class="chip" type="button">.glist</button><button class="chip" type="button">.gpause</button><button class="chip" type="button">.greroll</button><button class="chip" type="button">.gresume</button><button class="chip" type="button">.gstart</button></div></details><details class="mod" data-group="config"><summary><small>09 · 5 cmds</small><h2>⭐ Premium</h2><p>Claim, redeem and check Premium.</p></summary><div><button class="chip" type="button">.claim</button><button class="chip" type="button">.premium</button><button class="chip" type="button">.premiuminfo</button><button class="chip" type="button">.premiumuser</button><button class="chip" type="button">.redeem</button></div></details><details class="mod" data-group="config"><summary><small>10 · 7 cmds</small><h2>⚙️ Settings &amp; Rules</h2><p>Prefix, language and server rules.</p></summary><div><button class="chip" type="button">.247</button><button class="chip" type="button">.botprofile</button><button class="chip" type="button">.disable</button><button class="chip" type="button">.help</button><button class="chip" type="button">.language</button><button class="chip" type="button">.restrict</button><button class="chip" type="button">.setprefix</button></div></details></div>
+    <p id="empty" hidden>No command found.</p>
+  </main>
+  <script src="commands.js?v=11"></script>
+</body>
+</html>
