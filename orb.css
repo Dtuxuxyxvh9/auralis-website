@@ -9,3 +9,7 @@
 @keyframes orb-spin{to{transform:rotate(360deg)}}
 @keyframes orb-glow{to{opacity:.6;transform:scale(1.12)}}
 @media(prefers-reduced-motion:reduce){.orb *,.orb *::after,.orb::before{animation:none!important}}
+
+/* desktop mode: right side ki khaali jagah ka fix */
+html,body{overflow-x:hidden;overflow-x:clip}
+.ambient-two{right:0}
